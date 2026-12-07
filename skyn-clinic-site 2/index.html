@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SKYN Clinic | Dermatology, Skin &amp; Aesthetics in Motor City, Dubai</title>
+<meta name="description" content="SKYN Clinic is a British-run specialist dermatology clinic opening in Motor City, Dubai this December, offering dermatology, laser, aesthetics, semi permanent make up, lash &amp; brow and wellness treatments.">
+<meta name="theme-color" content="#4a0f19">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://skynclinik.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SKYN Clinic | Motor City, Dubai">
+<meta property="og:description" content="Expert care, beautifully personalised. Specialist dermatology, skin and aesthetic treatments, opening this December.">
+<meta property="og:url" content="https://skynclinik.com/">
+<meta property="og:image" content="https://skynclinik.com/images/reception-claret.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: alternating bands of deep claret and champagne, split hero, overlapping photo pairs, image-led service cards — after the reference, in SKYN's own colours. */
+:root{
+  --claret:#4a0f19;
+  --claret-deep:#360a12;
+  --champagne:#ddd0c1;
+  --cream:#f4ede4;
+  --bronze:#94714a;
+  --bronze-hi:#a8845a;
+  --ink:#2b1619;
+  --ink-soft:#5c4548;
+  --on-dark:#f4ede4;
+  --on-dark-soft:#d6c4bd;
+  --display:"Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
+  --body:"Jost", "Helvetica Neue", Arial, sans-serif;
+  --wrap:1180px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--cream);color:var(--ink);font-family:var(--body);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--champagne)}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1 em,h2 em,h3 em{font-style:italic}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--body);font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;padding:.95em 2.1em;background:var(--bronze);color:var(--cream);font-family:var(--body);font-size:.74rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--bronze);border-radius:2px;transition:background .25s,border-color .25s,color .25s;cursor:pointer}
+.btn:hover{background:var(--bronze-hi);border-color:var(--bronze-hi)}
+.btn.ghost{background:transparent;color:var(--on-dark);border-color:color-mix(in srgb,var(--on-dark) 45%,transparent)}
+.btn.ghost:hover{border-color:var(--on-dark);background:color-mix(in srgb,var(--on-dark) 8%,transparent)}
+.btn.line{background:transparent;color:var(--claret);border-color:var(--claret)}
+.btn.line:hover{background:var(--claret);color:var(--cream)}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:2px solid var(--bronze-hi);outline-offset:3px}
+
+/* Header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--champagne);border-bottom:1px solid color-mix(in srgb,var(--claret) 14%,transparent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:14px}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-decoration:none}
+.brand img{width:104px;height:auto;margin:-10px 0 -8px -10px}
+.brand span{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);position:relative;padding-block:4px}
+.nav ul a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--claret);transition:right .3s}
+.nav ul a:hover::after{right:0}
+.nav .btn{padding:.8em 1.6em}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--claret);color:var(--on-dark);min-height:560px}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;gap:28px;padding-block:72px;padding-left:max(24px,calc((100vw - var(--wrap))/2 + 24px),env(safe-area-inset-left,0px));padding-right:56px}
+.hero-copy .eyebrow{color:var(--on-dark-soft)}
+.hero h1{font-size:clamp(2.6rem,4.6vw,4rem);max-width:13ch}
+.hero p{max-width:42ch;color:var(--on-dark-soft)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.hero-img{position:relative;overflow:hidden;min-height:340px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.badge{position:absolute;left:28px;bottom:28px;background:color-mix(in srgb,var(--claret-deep) 82%,transparent);backdrop-filter:blur(6px);color:var(--on-dark);padding:16px 20px;border-left:2px solid var(--bronze-hi);max-width:calc(100% - 56px)}
+.badge strong{display:block;font-family:var(--display);font-size:1.35rem;font-weight:500;line-height:1.2}
+.badge span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-soft)}
+
+/* Welcome */
+.welcome{background:var(--champagne);padding-block:110px}
+.welcome .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.stack{position:relative;padding-bottom:70px;padding-right:90px}
+.stack .big{aspect-ratio:4/3.3;width:100%;object-fit:cover;object-position:18% 50%}
+.stack .small{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;box-shadow:0 24px 50px -20px color-mix(in srgb,var(--claret-deep) 55%,transparent);border:8px solid var(--champagne)}
+.copy{display:flex;flex-direction:column;gap:20px;min-width:0}
+.copy .eyebrow{color:var(--bronze)}
+.copy h2{font-size:clamp(2.2rem,3.6vw,3.2rem);color:var(--claret)}
+.copy p{max-width:52ch;color:var(--ink-soft)}
+.copy .btn{align-self:flex-start;margin-top:10px}
+
+/* Services */
+.services{background:var(--claret-deep);color:var(--on-dark);padding-block:100px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:48px}
+.sec-head .eyebrow{color:var(--bronze-hi);margin-bottom:14px;display:block}
+.sec-head h2{font-size:clamp(2.2rem,3.6vw,3.2rem);max-width:18ch}
+.head-actions{display:flex;align-items:center;gap:14px}
+.arrows{display:flex;gap:10px}
+.arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--bronze);background:var(--bronze);color:var(--cream);display:grid;place-items:center;cursor:pointer;transition:background .25s,opacity .25s}
+.arrow:hover{background:var(--bronze-hi)}
+.arrow:disabled{opacity:.35;cursor:default;background:transparent}
+.arrow svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.4}
+.cards{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab}
+.cards::-webkit-scrollbar{display:none}
+.cards.dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.cards.dragging .card{pointer-events:none}
+.progress{margin-top:28px;height:1px;background:color-mix(in srgb,var(--on-dark) 18%,transparent);position:relative}
+.progress span{position:absolute;top:-1px;left:0;height:3px;background:var(--bronze-hi);transition:left .3s,width .3s}
+.card{flex:0 0 calc((100% - 12px)/2.6);scroll-snap-align:start;user-select:none;-webkit-user-drag:none}
+.card img{-webkit-user-drag:none}
+.card{position:relative;aspect-ratio:3/4.4;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:28px 18px;text-decoration:none;color:var(--on-dark)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--claret-deep) 10%,transparent) 25%,color-mix(in srgb,var(--claret-deep) 88%,transparent) 100%);z-index:1}
+.card>*:not(img){position:relative;z-index:2}
+.card h3{font-size:1.75rem;line-height:1.15;margin-bottom:16px;text-wrap:balance}
+.card .btn{padding:.7em 1.4em;font-size:.66rem}
+.card:hover img{transform:scale(1.05)}
+
+/* Founder */
+.founder{background:var(--cream);padding-block:110px}
+.founder .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.portrait{position:relative}
+.portrait::before{content:"";position:absolute;inset:28px -28px -28px 28px;border:1px solid var(--bronze);z-index:0}
+.portrait img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-block:22px;border-top:1px solid color-mix(in srgb,var(--claret) 18%,transparent);border-bottom:1px solid color-mix(in srgb,var(--claret) 18%,transparent);margin-top:6px}
+.creds div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.creds strong{font-family:var(--display);font-size:2rem;font-weight:500;color:var(--claret);line-height:1}
+.creds span{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);line-height:1.4}
+.signature{font-family:var(--display);font-style:italic;font-size:1.6rem;color:var(--claret)}
+
+/* Why */
+.why{background:var(--claret);color:var(--on-dark);padding-block:100px}
+.why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.why .intro{display:flex;flex-direction:column;gap:20px}
+.why .intro .eyebrow{color:var(--bronze-hi)}
+.why h2{font-size:clamp(2.2rem,3.6vw,3.2rem)}
+.why .intro p{color:var(--on-dark-soft);max-width:48ch}
+.why .intro .btn{align-self:flex-start;margin-top:8px}
+.pillars{display:flex;flex-direction:column}
+.pillar{display:grid;grid-template-columns:56px 1fr;gap:20px;padding-block:30px;border-top:1px solid color-mix(in srgb,var(--on-dark) 18%,transparent)}
+.pillar:last-child{border-bottom:1px solid color-mix(in srgb,var(--on-dark) 18%,transparent)}
+.pillar svg{width:40px;height:40px;stroke:var(--bronze-hi);fill:none;stroke-width:1.2}
+.pillar h3{font-size:1.7rem;margin-bottom:10px}
+.pillar p{color:var(--on-dark-soft);min-width:0}
+
+/* Coming soon band */
+.soon{background:var(--champagne);padding-block:56px}
+.soon .wrap{display:grid;grid-template-columns:1fr 2fr 1fr;gap:48px;align-items:center}
+.soon img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.soon .mid{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.soon .eyebrow{color:var(--bronze)}
+.soon h2{font-size:clamp(2rem,3.2vw,2.8rem);color:var(--claret)}
+.soon p{color:var(--ink-soft);max-width:50ch}
+
+/* Final */
+.final{background:var(--claret-deep);color:var(--on-dark);padding-block:96px;text-align:center}
+.final .wrap{display:flex;flex-direction:column;align-items:center;gap:22px}
+.final h2{font-size:clamp(2.2rem,4vw,3.4rem);max-width:18ch}
+.final p{color:var(--on-dark-soft);max-width:58ch}
+.rule{width:56px;height:1px;background:var(--bronze-hi)}
+
+footer{background:var(--claret-deep);color:var(--on-dark-soft);border-top:1px solid color-mix(in srgb,var(--on-dark) 12%,transparent);padding-block:36px;font-size:.8rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .mark{font-family:var(--display);font-size:1.6rem;letter-spacing:.2em;color:var(--on-dark)}
+footer ul{display:flex;flex-wrap:wrap;gap:24px;list-style:none;margin:0;padding:0}
+footer a{text-decoration:none;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem}
+footer a:hover{color:var(--on-dark)}
+
+main section[id]{scroll-margin-top:84px}
+
+/* Dermatology page */
+.page-hero{display:grid;grid-template-columns:1.1fr .9fr;background:var(--claret);color:var(--on-dark);min-height:480px}
+.page-hero-copy{display:flex;flex-direction:column;justify-content:center;gap:24px;padding-block:72px;padding-left:max(24px,calc((100vw - var(--wrap))/2 + 24px),env(safe-area-inset-left,0px));padding-right:56px}
+.page-hero h1{font-size:clamp(2.6rem,4.6vw,4rem);max-width:14ch}
+.page-hero p{max-width:50ch;color:var(--on-dark-soft)}
+.page-hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.crumbs{display:flex;flex-wrap:wrap;gap:10px;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-soft)}
+.crumbs a{text-decoration:none}
+.crumbs a:hover{color:var(--on-dark)}
+.menu{background:var(--cream);padding-block:100px}
+.menu-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.menu-img{margin:0;position:sticky;top:110px;display:flex;flex-direction:column;gap:14px}
+.menu-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+.menu-img figcaption{font-family:var(--display);font-style:italic;font-size:1.15rem;color:var(--ink-soft)}
+.menu-lists{display:flex;flex-direction:column;gap:64px;min-width:0}
+.menu-group .eyebrow{color:var(--bronze);display:block;margin-bottom:8px}
+.treatments{list-style:none;margin:0;padding:0}
+.treatments li{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding-block:24px;border-bottom:1px solid color-mix(in srgb,var(--claret) 16%,transparent)}
+.treatments li div{min-width:0;display:flex;flex-direction:column;gap:6px}
+.treatments h3{font-size:clamp(1.5rem,2.4vw,1.95rem);color:var(--claret)}
+.treatments p{color:var(--ink-soft);max-width:48ch}
+.enquire{font-size:.7rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
+.enquire::after{content:"";width:22px;height:1px;background:currentColor;transition:width .25s}
+.enquire:hover{color:var(--claret)}
+.enquire:hover::after{width:34px}
+
+/* Contact page */
+.contact{background:var(--cream);padding-block:100px}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.details{display:flex;flex-direction:column;min-width:0}
+.details .eyebrow{color:var(--bronze);margin-bottom:8px}
+.detail{display:grid;grid-template-columns:44px 1fr;gap:18px;padding-block:26px;border-bottom:1px solid color-mix(in srgb,var(--claret) 16%,transparent)}
+.detail svg{width:30px;height:30px;stroke:var(--bronze);fill:none;stroke-width:1.2;margin-top:4px}
+.detail>div{min-width:0;display:flex;flex-direction:column;gap:4px}
+.detail h3{font-size:.72rem;font-family:var(--body);font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
+.detail .value{font-family:var(--display);font-size:clamp(1.45rem,2.2vw,1.8rem);color:var(--claret);line-height:1.25;overflow-wrap:anywhere;user-select:all}
+.detail-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px;margin-top:6px}
+.copy{background:none;border:1px solid color-mix(in srgb,var(--claret) 30%,transparent);color:var(--ink-soft);font-family:var(--body);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:.45em 1em;border-radius:2px;cursor:pointer}
+.copy:hover{border-color:var(--claret);color:var(--claret)}
+.enquiry{background:var(--champagne);padding:44px;display:flex;flex-direction:column;gap:20px;min-width:0}
+.enquiry h2{font-size:clamp(1.9rem,3vw,2.5rem);color:var(--claret);margin-bottom:6px}
+.enquiry .row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.enquiry label{display:flex;flex-direction:column;gap:8px;font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);min-width:0}
+.enquiry label span{color:var(--claret)}
+.enquiry input,.enquiry textarea{font:inherit;font-size:1rem;font-weight:300;letter-spacing:0;text-transform:none;color:var(--ink);background:var(--cream);border:1px solid color-mix(in srgb,var(--claret) 22%,transparent);border-radius:2px;padding:.8em .9em;width:100%}
+.enquiry textarea{resize:vertical;min-height:130px}
+.enquiry input:focus,.enquiry textarea:focus{outline:none;border-color:var(--bronze);box-shadow:0 0 0 3px color-mix(in srgb,var(--bronze) 22%,transparent)}
+.enquiry [aria-invalid="true"]{border-color:var(--claret);box-shadow:0 0 0 3px color-mix(in srgb,var(--claret) 18%,transparent)}
+.enquiry .btn{align-self:flex-start}
+.form-note{font-size:.92rem;min-height:0}
+.form-note:empty{display:none}
+.form-note.error{color:var(--claret);font-weight:400}
+.form-note.ok{color:var(--ink);background:var(--cream);border-left:2px solid var(--bronze);padding:12px 16px}
+
+/* Mobile menu */
+.nav-toggle{display:none;width:44px;height:44px;border:1px solid color-mix(in srgb,var(--claret) 30%,transparent);border-radius:2px;background:transparent;cursor:pointer;place-items:center;padding:0}
+.nav-toggle span{display:block;width:18px;height:1px;background:var(--claret);position:relative;transition:background .2s}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:1px;background:var(--claret);transition:transform .25s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+header.open .nav-toggle span{background:transparent}
+header.open .nav-toggle span::before{transform:translateY(6px) rotate(45deg)}
+header.open .nav-toggle span::after{transform:translateY(-6px) rotate(-45deg)}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+
+/* Responsive */
+@media (max-width:960px){
+  .nav{justify-content:flex-start;gap:12px}
+  .nav .btn{margin-left:auto}
+  .nav-toggle{display:inline-grid}
+  .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;background:var(--champagne);border-bottom:1px solid color-mix(in srgb,var(--claret) 14%,transparent);padding:6px max(24px,env(safe-area-inset-right,0px)) 14px max(24px,env(safe-area-inset-left,0px));box-shadow:0 18px 30px -20px color-mix(in srgb,var(--claret-deep) 50%,transparent)}
+  header.open .nav ul{display:flex}
+  .nav ul a{display:block;padding-block:14px;border-bottom:1px solid color-mix(in srgb,var(--claret) 10%,transparent)}
+  .nav ul li:last-child a{border-bottom:0}
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));padding-block:56px}
+  .hero-img{min-height:360px}
+  .welcome .wrap,.founder .wrap,.why .wrap{grid-template-columns:1fr;gap:56px}
+  .card{flex-basis:calc((100% - 6px)/1.6)}
+  .soon .wrap{grid-template-columns:1fr 1fr}
+  .soon .mid{grid-column:1/-1;order:-1}
+  .welcome,.founder{padding-block:80px}
+  .portrait{max-width:440px;margin-right:28px}
+  .page-hero{grid-template-columns:1fr}
+  .page-hero-copy{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));padding-block:56px}
+  .menu{padding-block:72px}
+  .menu-grid{grid-template-columns:1fr;gap:48px}
+  .menu-img{position:static}
+  .menu-img img{aspect-ratio:16/10}
+  .contact{padding-block:72px}
+  .contact-grid{grid-template-columns:1fr;gap:48px}
+}
+@media (max-width:520px){
+  .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .hero-copy{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .nav .btn{padding:.7em 1.1em;font-size:.68rem}
+  .brand span{display:none}
+  .stack{padding-right:50px;padding-bottom:50px}
+  .card h3{font-size:1.35rem}
+  .card{padding:22px 14px;flex-basis:82%}
+  .arrow{width:42px;height:42px}
+  .head-actions .btn{display:none}
+  .creds strong{font-size:1.6rem}
+  .creds span{font-size:.62rem}
+  .pillar{grid-template-columns:1fr;gap:12px}
+  .page-hero-copy{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .treatments li{grid-template-columns:1fr;gap:10px}
+  .enquiry{padding:28px 20px}
+  .enquiry .row{grid-template-columns:1fr}
+  .detail{grid-template-columns:1fr;gap:10px}
+}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="SKYN Clinic home">
+      <img src="images/skyn-logo.png" alt="SKYN">
+      <span>Dermatology · Skin · Aesthetics</span>
+    </a>
+    <ul id="site-menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#founder">Founder</a></li>
+      <li><a href="#contact-us">Contact</a></li>
+    </ul>
+    <a class="btn" href="#contact-us">Book Now</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<div id="view-home">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">Opening December · Motor City, Dubai</span>
+      <h1>SKYN Clinic: <em>expert</em> care, <em>beautifully</em> personalised.</h1>
+      <p>A British-run specialist dermatology clinic bringing advanced laser, skin and aesthetic treatments to Motor City, Dubai.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book Now</a>
+        <a class="btn ghost" href="#services">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/reception-claret.jpg" alt="The SKYN Clinic reception: a claret marble desk beneath the SKYN sign, with velvet seating and warm lighting">
+      <div class="badge"><strong>Coming soon</strong><span>Motor City, Dubai</span></div>
+    </div>
+  </section>
+
+  <section class="welcome" id="about">
+    <div class="wrap">
+      <div class="stack">
+        <img class="big" src="images/reception-claret.jpg" alt="Arched mirror and velvet banquette in the SKYN Clinic lounge" loading="lazy">
+        <img class="small" src="images/treatment-practitioner.jpg" alt="A SKYN specialist performing a skin treatment" loading="lazy">
+      </div>
+      <div class="copy">
+        <span class="eyebrow">Welcome to SKYN Clinic</span>
+        <h2>Expert care, <em>beautifully</em> personalised.</h2>
+        <p>Combining expert dermatological care with advanced laser, skin and aesthetic treatments, we offer a personalised approach to help you achieve healthy skin and natural-looking results.</p>
+        <p>Our thoughtfully designed clinic brings together clinical expertise, attentive care and a welcoming environment, with treatments tailored to your individual needs and goals.</p>
+        <a class="btn line" href="#founder">Meet the Team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Our Services</span>
+          <h2>A complete approach to skin, beauty <em>&amp;</em> wellness.</h2>
+        </div>
+        <div class="head-actions">
+          <a class="btn ghost" href="#opening">View All Services</a>
+          <div class="arrows">
+            <button class="arrow" id="svc-prev" type="button" aria-label="Previous service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="arrow" id="svc-next" type="button" aria-label="Next service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="cards" id="svc-track" tabindex="0" aria-label="Our services, scroll sideways for more">
+        <a class="card" href="#dermatology">
+          <img src="images/treatment-practitioner.jpg" alt="" loading="lazy" style="object-position:50% 70%">
+          <h3>Dermatology</h3>
+          <span class="btn">Learn more</span>
+        </a>
+        <a class="card" href="#laser-treatments">
+          <img src="images/lobby-cream.jpg" alt="" loading="lazy" style="object-position:57% 50%">
+          <h3>Laser Treatments</h3>
+          <span class="btn">Learn more</span>
+        </a>
+        <a class="card" href="#aesthetics">
+          <img src="images/sophie-portrait.jpg" alt="" loading="lazy" style="object-position:50% 30%">
+          <h3>Aesthetics</h3>
+          <span class="btn">Learn more</span>
+        </a>
+        <a class="card" href="#dermatology">
+          <img src="images/treatment-hydrafacial.jpg" alt="" loading="lazy" style="object-position:50% 45%">
+          <h3>Medical Grade Skin Treatments</h3>
+          <span class="btn">Learn more</span>
+        </a>
+        <a class="card" href="#semi-permanent-make-up">
+          <img src="images/treatment-lip-blush.jpg" alt="" loading="lazy" style="object-position:40% 50%">
+          <h3>Semi Permanent Make Up</h3>
+          <span class="btn">Learn more</span>
+        </a>
+        <a class="card" href="#lash-and-brow">
+          <img src="images/treatment-lash-brow.jpg" alt="" loading="lazy" style="object-position:50% 55%">
+          <h3>Lash &amp; Brow Therapy</h3>
+          <span class="btn">Learn more</span>
+        </a>
+        <a class="card" href="#wellness">
+          <img src="images/wellness-massage.webp" alt="" loading="lazy" style="object-position:45% 40%">
+          <h3>Wellness</h3>
+          <span class="btn">Learn more</span>
+        </a>
+      </div>
+      <div class="progress" aria-hidden="true"><span id="svc-bar"></span></div>
+    </div>
+  </section>
+<script>
+(function(){
+  var t=document.getElementById('svc-track'),prev=document.getElementById('svc-prev'),next=document.getElementById('svc-next'),bar=document.getElementById('svc-bar');
+  function step(){var c=t.querySelector('.card');return c?c.getBoundingClientRect().width+6:t.clientWidth}
+  function update(){
+    var max=t.scrollWidth-t.clientWidth;
+    prev.disabled=t.scrollLeft<=2; next.disabled=t.scrollLeft>=max-2;
+    var w=t.clientWidth/t.scrollWidth*100; bar.style.width=w+'%';
+    bar.style.left=(max>0?t.scrollLeft/max*(100-w):0)+'%';
+  }
+  prev.addEventListener('click',function(){t.scrollBy({left:-step()})});
+  next.addEventListener('click',function(){t.scrollBy({left:step()})});
+  t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){t.scrollBy({left:step()});e.preventDefault()}if(e.key==='ArrowLeft'){t.scrollBy({left:-step()});e.preventDefault()}});
+  t.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',update);
+  // mouse drag on desktop (touch swipes natively)
+  var down=false,moved=false,sx=0,sl=0;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=t.scrollLeft});
+  window.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>5){moved=true;t.classList.add('dragging')}if(moved)t.scrollLeft=sl-dx});
+  window.addEventListener('pointerup',function(){if(!down)return;down=false;if(moved){var s=step(),i=Math.round(t.scrollLeft/s);t.classList.remove('dragging');t.scrollTo({left:i*s})}});
+  t.addEventListener('click',function(e){if(moved){e.preventDefault();moved=false}},true);
+  update();
+})();
+</script>
+
+  <section class="founder" id="founder">
+    <div class="wrap">
+      <div class="portrait">
+        <img src="images/sophie-portrait.jpg" alt="Sophie, founder of SKYN Clinic" loading="lazy">
+      </div>
+      <div class="copy">
+        <span class="eyebrow">Meet Our Founder</span>
+        <h2>Meet Sophie, our founder <em>&amp;</em> skin specialist.</h2>
+        <p>I'm Sophie, owner and founder of Skin Cosmetics, with 15 years of industry experience as an international skin and laser specialist, UK aesthetic injector and educator.</p>
+        <p>Having completed extensive training in the UK, I combine my knowledge and experience with honest advice and personalised care.</p>
+        <div class="creds">
+          <div><strong>15</strong><span>Years in the industry</span></div>
+          <div><strong>UK</strong><span>Trained aesthetic injector</span></div>
+          <div><strong>Laser</strong><span>International skin specialist</span></div>
+        </div>
+        <p class="signature">Sophie</p>
+        <a class="btn line" href="#opening">Meet Sophie &amp; the Team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap">
+      <div class="intro">
+        <span class="eyebrow">Why Choose SKYN Clinic?</span>
+        <h2>Expert care. <em>Natural</em> beauty.</h2>
+        <p>At SKYN Clinic, we believe exceptional skin care goes beyond treatments. Our approach combines clinical expertise, honest advice and personalised attention to help you feel confident, informed and comfortable in your own skin.</p>
+        <a class="btn" href="#services">View All Services</a>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="14" r="6"/><path d="M8 34c1.5-7 6.5-11 12-11s10.5 4 12 11"/></svg>
+          <div>
+            <h3>Care that's personal to you</h3>
+            <p>We take the time to understand your individual concerns and goals, offering honest guidance and treatments tailored to your needs.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C10 27 6 21 6 15a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 6-4 12-14 19z"/></svg>
+          <div>
+            <h3>A welcoming, holistic approach</h3>
+            <p>We recognise the connection between skin, beauty and overall wellbeing, creating a welcoming environment where you can feel supported throughout your experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soon" id="opening">
+    <div class="wrap">
+      <img src="images/treatment-lip-blush.jpg" alt="Semi permanent lip treatment" loading="lazy" style="object-position:45% 50%">
+      <div class="mid">
+        <span class="eyebrow">Coming Soon · Motor City, Dubai</span>
+        <h2>Something special is coming to Motor City.</h2>
+        <p>SKYN Clinic is preparing to open its doors this December, bringing a thoughtfully designed space dedicated to specialist dermatology, skin, beauty and wellness. Have a question about our opening or want to learn more about the clinic? We'd love to hear from you.</p>
+        <a class="btn" href="#contact-us">Make an Enquiry</a>
+      </div>
+      <img src="images/reception-claret.jpg" alt="SKYN Clinic reception desk" loading="lazy" style="object-position:62% 50%">
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Discover the care your skin <em>deserves.</em></h2>
+      <p>From specialist dermatology and advanced laser treatments to personalised skin care, aesthetics and beauty enhancements, explore our range of services designed around your individual needs and goals.</p>
+      <a class="btn" href="#services">Explore Our Services</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-dermatology" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span><a href="#services">Services</a><span aria-hidden="true">/</span>Dermatology</nav>
+      <h1>Dermatology <em>&amp;</em> Skin Treatments</h1>
+      <p>Your skin is unique, and understanding its needs is an important first step. Our skin services bring together specialist dermatology consultations and professional facial treatments, with care tailored to your individual concerns and goals.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book a Consultation</a>
+        <a class="btn ghost" href="#services">All Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/treatment-practitioner.jpg" alt="A SKYN specialist performing a skin treatment" style="object-position:50% 40%">
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap menu-grid">
+      <figure class="menu-img">
+        <img src="images/treatment-hydrafacial.jpg" alt="A HydraFacial treatment in progress" loading="lazy">
+        <figcaption>Consultation first, then a treatment plan built around your skin.</figcaption>
+      </figure>
+      <div class="menu-lists">
+        <div class="menu-group">
+          <span class="eyebrow">Consultations</span>
+          <ul class="treatments">
+            <li>
+              <div>
+                <h3>Dermatology Consultations</h3>
+                <p>Consultations with our specialist dermatologist for all skin concerns and diagnostics.</p>
+              </div>
+              <a class="enquire" href="#contact-us" data-treatment="Dermatology Consultations">Enquire</a>
+            </li>
+            <li><div><h3>Hair Loss Consultation</h3></div><a class="enquire" href="#contact-us" data-treatment="Hair Loss Consultation">Enquire</a></li>
+          </ul>
+        </div>
+        <div class="menu-group">
+          <span class="eyebrow">Facials &amp; Skin Treatments</span>
+          <ul class="treatments">
+            <li><div><h3>iS Clinical Facials</h3></div><a class="enquire" href="#contact-us" data-treatment="iS Clinical Facials">Enquire</a></li>
+            <li><div><h3>HydraFacial Standard</h3></div><a class="enquire" href="#contact-us" data-treatment="HydraFacial Standard">Enquire</a></li>
+            <li><div><h3>HydraFacial Deluxe</h3></div><a class="enquire" href="#contact-us" data-treatment="HydraFacial Deluxe">Enquire</a></li>
+            <li><div><h3>BioRePeel</h3></div><a class="enquire" href="#contact-us" data-treatment="BioRePeel">Enquire</a></li>
+            <li><div><h3>Cosmelan Treatment for Pigmentation</h3></div><a class="enquire" href="#contact-us" data-treatment="Cosmelan Treatment for Pigmentation">Enquire</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Begin with a <em>consultation.</em></h2>
+      <p>Opening December in Motor City, Dubai. Make an enquiry and we'll help you find the right treatment for your skin.</p>
+      <a class="btn" href="#contact-us">Make an Enquiry</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-laser-treatments" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span><a href="#services">Services</a><span aria-hidden="true">/</span>Laser Treatments</nav>
+      <h1>Laser <em>Treatments</em></h1>
+      <p>Explore our selection of laser and light-based treatments, bringing together specialist technology and individualised care for a range of skin and aesthetic concerns.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book a Consultation</a>
+        <a class="btn ghost" href="#services">All Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/lobby-cream.jpg" alt="The SKYN Clinic lobby, with an arched doorway leading to a treatment room" style="object-position:57% 50%">
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap menu-grid">
+      <figure class="menu-img">
+        <img src="images/treatment-hydrafacial.jpg" alt="A device-based skin treatment in progress" loading="lazy">
+        <figcaption>Specialist technology, with care tailored to your skin.</figcaption>
+      </figure>
+      <div class="menu-lists">
+        <div class="menu-group">
+          <span class="eyebrow">Laser &amp; Light Treatments</span>
+          <ul class="treatments">
+            <li><div><h3>Soprano Laser Lifting Facials</h3></div><a class="enquire" href="#contact-us" data-treatment="Soprano Laser Lifting Facials">Enquire</a></li>
+            <li><div><h3>BBL HERO IPL</h3></div><a class="enquire" href="#contact-us" data-treatment="BBL HERO IPL">Enquire</a></li>
+            <li><div><h3>Soprano Hair Laser Removal</h3></div><a class="enquire" href="#contact-us" data-treatment="Soprano Hair Laser Removal">Enquire</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Begin with a <em>consultation.</em></h2>
+      <p>Opening December in Motor City, Dubai. Make an enquiry and we'll help you find the right treatment for your skin.</p>
+      <a class="btn" href="#contact-us">Make an Enquiry</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-semi-permanent-make-up" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span><a href="#services">Services</a><span aria-hidden="true">/</span>Semi Permanent Make Up</nav>
+      <h1>Semi Permanent <em>Make Up</em></h1>
+      <p>Enhance your natural features and simplify your everyday beauty routine with our range of semi-permanent makeup services. From brows to lips and eyeliner, explore options designed to complement your individual look.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book a Consultation</a>
+        <a class="btn ghost" href="#services">All Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/treatment-lip-blush.jpg" alt="Close-up of a lip blush treatment" style="object-position:40% 50%">
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap menu-grid">
+      <figure class="menu-img">
+        <img src="images/treatment-lash-brow.jpg" alt="A brow and lash treatment in progress" loading="lazy" style="object-position:50% 55%">
+        <figcaption>Brows, lips and eyeliner, designed to complement your look.</figcaption>
+      </figure>
+      <div class="menu-lists">
+        <div class="menu-group">
+          <span class="eyebrow">Brows, Lips &amp; Eyeliner</span>
+          <ul class="treatments">
+            <li><div><h3>Eyebrows SPM</h3></div><a class="enquire" href="#contact-us" data-treatment="Eyebrows SPM">Enquire</a></li>
+            <li><div><h3>Microblading</h3></div><a class="enquire" href="#contact-us" data-treatment="Microblading">Enquire</a></li>
+            <li><div><h3>Lip Blush</h3></div><a class="enquire" href="#contact-us" data-treatment="Lip Blush">Enquire</a></li>
+            <li><div><h3>Ombre Lip Blush</h3></div><a class="enquire" href="#contact-us" data-treatment="Ombre Lip Blush">Enquire</a></li>
+            <li><div><h3>Eyeliner</h3></div><a class="enquire" href="#contact-us" data-treatment="Eyeliner">Enquire</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Begin with a <em>consultation.</em></h2>
+      <p>Opening December in Motor City, Dubai. Make an enquiry and we'll help you find the right treatment for you.</p>
+      <a class="btn" href="#contact-us">Make an Enquiry</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-aesthetics" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span><a href="#services">Services</a><span aria-hidden="true">/</span>Aesthetics</nav>
+      <h1><em>Aesthetics</em></h1>
+      <p>At SKYN Clinic, our aesthetic services reflect a personalised approach to beauty and facial enhancement. Our treatment selection includes injectables and other aesthetic procedures, with suitability and individual concerns assessed through professional consultation.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book a Consultation</a>
+        <a class="btn ghost" href="#services">All Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/treatment-practitioner.jpg" alt="A SKYN specialist performing a facial aesthetic treatment" style="object-position:50% 45%">
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap menu-grid">
+      <figure class="menu-img">
+        <img src="images/sophie-portrait.jpg" alt="Sophie, founder of SKYN Clinic and UK aesthetic injector" loading="lazy" style="object-position:50% 25%">
+        <figcaption>Every treatment begins with a professional consultation.</figcaption>
+      </figure>
+      <div class="menu-lists">
+        <div class="menu-group">
+          <span class="eyebrow">Aesthetic Treatments</span>
+          <ul class="treatments">
+            <li><div><h3>Botox</h3></div><a class="enquire" href="#contact-us" data-treatment="Botox">Enquire</a></li>
+            <li><div><h3>Dermal Fillers</h3></div><a class="enquire" href="#contact-us" data-treatment="Dermal Fillers">Enquire</a></li>
+            <li><div><h3>Skin Boosters</h3></div><a class="enquire" href="#contact-us" data-treatment="Skin Boosters">Enquire</a></li>
+            <li><div><h3>Polynucleotides</h3></div><a class="enquire" href="#contact-us" data-treatment="Polynucleotides">Enquire</a></li>
+            <li><div><h3>PRP</h3></div><a class="enquire" href="#contact-us" data-treatment="PRP">Enquire</a></li>
+            <li><div><h3>PLLA / Sculptra</h3></div><a class="enquire" href="#contact-us" data-treatment="PLLA / Sculptra">Enquire</a></li>
+            <li><div><h3>Dissolving</h3></div><a class="enquire" href="#contact-us" data-treatment="Dissolving">Enquire</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Begin with a <em>consultation.</em></h2>
+      <p>Opening December in Motor City, Dubai. Make an enquiry and we'll help you find the right treatment for you.</p>
+      <a class="btn" href="#contact-us">Make an Enquiry</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-lash-and-brow" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span><a href="#services">Services</a><span aria-hidden="true">/</span>Lash &amp; Brow Therapy</nav>
+      <h1>Lash <em>&amp;</em> Brow Therapy</h1>
+      <p>Our lash and brow services focus on enhancing your natural features with thoughtful beauty treatments. Whether you prefer subtle definition or a more polished everyday look, explore our selection of beauty enhancements.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book a Consultation</a>
+        <a class="btn ghost" href="#services">All Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/treatment-lash-brow.jpg" alt="A lash and brow treatment in progress" style="object-position:50% 60%">
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap menu-grid">
+      <figure class="menu-img">
+        <img src="images/reception-claret.jpg" alt="The SKYN Clinic lounge, with an arched mirror and velvet banquette" loading="lazy" style="object-position:15% 50%">
+        <figcaption>Subtle definition or a polished everyday look.</figcaption>
+      </figure>
+      <div class="menu-lists">
+        <div class="menu-group">
+          <span class="eyebrow">Lashes</span>
+          <ul class="treatments">
+            <li><div><h3>Lash Extensions</h3></div><a class="enquire" href="#contact-us" data-treatment="Lash Extensions">Enquire</a></li>
+            <li><div><h3>Lash Lift</h3></div><a class="enquire" href="#contact-us" data-treatment="Lash Lift">Enquire</a></li>
+            <li><div><h3>Korean Lash Lift</h3></div><a class="enquire" href="#contact-us" data-treatment="Korean Lash Lift">Enquire</a></li>
+          </ul>
+        </div>
+        <div class="menu-group">
+          <span class="eyebrow">Brows</span>
+          <ul class="treatments">
+            <li><div><h3>HD Brows</h3></div><a class="enquire" href="#contact-us" data-treatment="HD Brows">Enquire</a></li>
+            <li><div><h3>Brow Wax and Tint Services</h3></div><a class="enquire" href="#contact-us" data-treatment="Brow Wax and Tint Services">Enquire</a></li>
+            <li><div><h3>Brow Lamination</h3></div><a class="enquire" href="#contact-us" data-treatment="Brow Lamination">Enquire</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Begin with a <em>consultation.</em></h2>
+      <p>Opening December in Motor City, Dubai. Make an enquiry and we'll help you find the right treatment for you.</p>
+      <a class="btn" href="#contact-us">Make an Enquiry</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-wellness" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span><a href="#services">Services</a><span aria-hidden="true">/</span>Wellness</nav>
+      <h1><em>Wellness</em></h1>
+      <p>Our wellness services focus on supporting how you feel as well as how you look. From IV drips to peptide consultations and lymphatic drainage massage, explore treatments designed around your overall wellbeing.</p>
+      <div class="actions">
+        <a class="btn" href="#contact-us">Book a Consultation</a>
+        <a class="btn ghost" href="#services">All Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/wellness-massage.webp" alt="A relaxing facial massage on a treatment bed" style="object-position:50% 40%">
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap menu-grid">
+      <figure class="menu-img">
+        <img src="images/lobby-cream.jpg" alt="Sunlight across the SKYN Clinic lobby" loading="lazy" style="object-position:22% 50%">
+        <figcaption>Care for skin, beauty and overall wellbeing.</figcaption>
+      </figure>
+      <div class="menu-lists">
+        <div class="menu-group">
+          <span class="eyebrow">Wellness Treatments</span>
+          <ul class="treatments">
+            <li><div><h3>IV Drips</h3></div><a class="enquire" href="#contact-us" data-treatment="IV Drips">Enquire</a></li>
+            <li><div><h3>Peptide Consultations</h3></div><a class="enquire" href="#contact-us" data-treatment="Peptide Consultations">Enquire</a></li>
+            <li><div><h3>Lymphatic Drainage Massage</h3></div><a class="enquire" href="#contact-us" data-treatment="Lymphatic Drainage Massage">Enquire</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="rule"></div>
+      <h2>Begin with a <em>consultation.</em></h2>
+      <p>Opening December in Motor City, Dubai. Make an enquiry and we'll help you find the right treatment for you.</p>
+      <a class="btn" href="#contact-us">Make an Enquiry</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-contact-us" hidden>
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">/</span>Contact Us</nav>
+      <h1>Contact <em>Us</em></h1>
+      <p>Have a question or want to learn more about SKYN Clinic? We're here to help. Get in touch with our team, and we'll be happy to assist with your enquiry.</p>
+    </div>
+    <div class="hero-img">
+      <img src="images/lobby-cream.jpg" alt="The SKYN Clinic lobby: a fluted marble desk, claret velvet chairs and an arched doorway to the treatment rooms" style="object-position:68% 50%">
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap contact-grid">
+      <div class="details">
+        <span class="eyebrow">Get in Touch</span>
+        <div class="detail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+          <div>
+            <h3>Email</h3>
+            <p class="value" id="email-value">Sophie@skynclinik.com</p>
+            <div class="detail-actions">
+              <a class="enquire" href="mailto:Sophie@skynclinik.com">Send an email</a>
+              <button class="copy" type="button" data-copy="Sophie@skynclinik.com">Copy</button>
+            </div>
+          </div>
+        </div>
+        <div class="detail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div>
+            <h3>Our Location</h3>
+            <p class="value">Motor City, Dubai, United Arab Emirates</p>
+            <div class="detail-actions">
+              <a class="enquire" href="https://www.google.com/maps/search/?api=1&amp;query=Motor+City+Dubai" target="_blank" rel="noopener">View on map</a>
+            </div>
+          </div>
+        </div>
+        <div class="detail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg>
+          <div>
+            <h3>WhatsApp</h3>
+            <p class="value">+971 50 120 3493</p>
+            <div class="detail-actions">
+              <a class="enquire" href="https://wa.me/971501203493" target="_blank" rel="noopener">Message us</a>
+              <button class="copy" type="button" data-copy="+971 50 120 3493">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="enquiry" id="enquiry-form" novalidate>
+        <h2>Send us a <em>message</em></h2>
+        <div class="row">
+          <label for="f-first">First name <span aria-hidden="true">*</span>
+            <input id="f-first" name="first" type="text" autocomplete="given-name" required>
+          </label>
+          <label for="f-last">Last name
+            <input id="f-last" name="last" type="text" autocomplete="family-name">
+          </label>
+        </div>
+        <div class="row">
+          <label for="f-email">Email <span aria-hidden="true">*</span>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </label>
+          <label for="f-phone">Phone
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+          </label>
+        </div>
+        <label for="f-message">Write a message
+          <textarea id="f-message" name="message" rows="5"></textarea>
+        </label>
+        <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_honey" id="f-honey" tabindex="-1" autocomplete="off"></label>
+        <p class="form-note" id="form-note" role="status"></p>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+</div>
+</main>
+<script>
+(function(){
+  var views={home:document.getElementById('view-home'),dermatology:document.getElementById('view-dermatology'),'laser-treatments':document.getElementById('view-laser-treatments'),aesthetics:document.getElementById('view-aesthetics'),'lash-and-brow':document.getElementById('view-lash-and-brow'),wellness:document.getElementById('view-wellness'),'semi-permanent-make-up':document.getElementById('view-semi-permanent-make-up'),'contact-us':document.getElementById('view-contact-us')};
+  var titles={home:'SKYN Clinic',dermatology:'Dermatology & Skin Treatments · SKYN Clinic','laser-treatments':'Laser Treatments · SKYN Clinic',aesthetics:'Aesthetics · SKYN Clinic','lash-and-brow':'Lash & Brow Therapy · SKYN Clinic',wellness:'Wellness · SKYN Clinic','semi-permanent-make-up':'Semi Permanent Make Up · SKYN Clinic','contact-us':'Contact Us · SKYN Clinic'};
+  var pendingTreatment=null;
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-treatment]');if(a)pendingTreatment=a.getAttribute('data-treatment')},true);
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1)),v=views[h]?h:'home';
+    for(var k in views)views[k].hidden=k!==v;
+    document.title=titles[v];
+    if(v==='contact-us'&&pendingTreatment){var m=document.getElementById('f-message');if(!m.value.trim())m.value="I'd like to enquire about "+pendingTreatment+".";pendingTreatment=null}
+    window.dispatchEvent(new Event('resize'));
+    var el=v==='home'&&h&&h!=='top'?document.getElementById(h):null;
+    if(el){el.scrollIntoView()}else{window.scrollTo(0,0)}
+  }
+  window.addEventListener('hashchange',route);
+  if(location.hash) route();
+
+  // copy buttons
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var txt=b.getAttribute('data-copy');
+      function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
+      function fallback(){var p=b.closest('.detail').querySelector('.value');var r=document.createRange();r.selectNodeContents(p);var s=window.getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+      try{navigator.clipboard.writeText(txt).then(done,fallback)}catch(err){fallback()}
+    });
+  });
+
+  // enquiry form: sends to the clinic inbox through FormSubmit (https://formsubmit.co)
+  // The first enquiry triggers a one-time activation email to this address: click the link in it.
+  var FORM_TO='Sophie@skynclinik.com';
+  var form=document.getElementById('enquiry-form'),note=document.getElementById('form-note');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var first=form.querySelector('#f-first'),email=form.querySelector('#f-email'),bad=[];
+    [first,email].forEach(function(f){f.removeAttribute('aria-invalid')});
+    if(!first.value.trim())bad.push(first);
+    if(!email.value.trim()||!email.checkValidity())bad.push(email);
+    if(bad.length){
+      bad.forEach(function(f){f.setAttribute('aria-invalid','true')});
+      note.className='form-note error';
+      note.textContent=bad.indexOf(first)>-1&&bad.indexOf(email)>-1?'Please add your first name and a valid email address.':bad[0]===first?'Please add your first name.':'Please add a valid email address, such as name@example.com.';
+      bad[0].focus();return;
+    }
+    var btn=form.querySelector('button[type="submit"]');
+    btn.disabled=true; btn.textContent='Sending…';
+    note.className='form-note'; note.textContent='';
+    var data={
+      name:(first.value.trim()+' '+form.querySelector('#f-last').value.trim()).trim(),
+      email:email.value.trim(),
+      phone:form.querySelector('#f-phone').value.trim(),
+      message:form.querySelector('#f-message').value.trim(),
+      _subject:'New enquiry from skynclinik.com',
+      _template:'table',
+      _captcha:'false',
+      _honey:form.querySelector('#f-honey').value
+    };
+    fetch('https://formsubmit.co/ajax/'+FORM_TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json()})
+      .then(function(res){
+        if(String(res.success)!=='true')throw new Error(res.message||'Not sent');
+        note.className='form-note ok';
+        note.textContent='Thank you, '+first.value.trim()+'. Your message has been sent and we will be in touch soon.';
+        form.reset();
+      })
+      .catch(function(){
+        note.className='form-note error';
+        note.textContent="Sorry, your message couldn't be sent. Please email Sophie@skynclinik.com or message us on WhatsApp on +971 50 120 3493.";
+      })
+      .then(function(){btn.disabled=false; btn.textContent='Submit'});
+  });
+
+  // mobile menu
+  var header=document.querySelector('header'),toggle=document.getElementById('nav-toggle');
+  function setMenu(open){header.classList.toggle('open',open);toggle.setAttribute('aria-expanded',open?'true':'false');toggle.setAttribute('aria-label',open?'Close menu':'Open menu')}
+  toggle.addEventListener('click',function(){setMenu(!header.classList.contains('open'))});
+  document.getElementById('site-menu').addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  window.addEventListener('hashchange',function(){setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&header.classList.contains('open')){setMenu(false);toggle.focus()}});
+})();
+</script>
+
+<footer>
+  <div class="wrap">
+    <span class="mark">SKYN</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#founder">Founder</a></li>
+      <li><a href="#contact-us">Contact</a></li>
+    </ul>
+    <span>Motor City, Dubai · Opening December</span>
+  </div>
+</footer>
+
+</body>
+</html>
