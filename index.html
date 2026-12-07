@@ -840,7 +840,7 @@ header.open .nav-toggle span::after{transform:translateY(-6px) rotate(-45deg)}
       <form class="enquiry" id="enquiry-form" novalidate>
         <h2>Send us a <em>message</em></h2>
         <div class="row">
-          <label for="f-first">First name <span aria-hidden="true">*</span>
+          <label for="f-first"><span class="lbl">First name <span aria-hidden="true">*</span></span>
             <input id="f-first" name="first" type="text" autocomplete="given-name" required>
           </label>
           <label for="f-last">Last name
@@ -848,7 +848,7 @@ header.open .nav-toggle span::after{transform:translateY(-6px) rotate(-45deg)}
           </label>
         </div>
         <div class="row">
-          <label for="f-email">Email <span aria-hidden="true">*</span>
+          <label for="f-email"><span class="lbl">Email <span aria-hidden="true">*</span></span>
             <input id="f-email" name="email" type="email" autocomplete="email" required>
           </label>
           <label for="f-phone">Phone
@@ -894,9 +894,9 @@ header.open .nav-toggle span::after{transform:translateY(-6px) rotate(-45deg)}
     });
   });
 
-  // enquiry form: sends to the clinic inbox through FormSubmit (https://formsubmit.co)
-  // The first enquiry triggers a one-time activation email to this address: click the link in it.
-  var FORM_TO='Sophie@skynclinik.com';
+  // enquiry form: sends to the clinic inbox through Formspree (https://formspree.io)
+  // Paste the form's endpoint from the Formspree dashboard between the quotes below.
+  var FORM_ENDPOINT='https://formspree.io/f/mjyrkbdy';
   var form=document.getElementById('enquiry-form'),note=document.getElementById('form-note');
   form.addEventListener('submit',function(e){
     e.preventDefault();
@@ -919,19 +919,18 @@ header.open .nav-toggle span::after{transform:translateY(-6px) rotate(-45deg)}
       phone:form.querySelector('#f-phone').value.trim(),
       message:form.querySelector('#f-message').value.trim(),
       _subject:'New enquiry from skynclinik.com',
-      _template:'table',
-      _captcha:'false',
-      _honey:form.querySelector('#f-honey').value
+      _gotcha:form.querySelector('#f-honey').value
     };
-    fetch('https://formsubmit.co/ajax/'+FORM_TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-      .then(function(r){return r.json()})
-      .then(function(res){
-        if(String(res.success)!=='true')throw new Error(res.message||'Not sent');
+    fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(res){
+        if(!r.ok)throw new Error((res.errors&&res.errors.map(function(x){return x.message}).join('; '))||res.error||('HTTP '+r.status));
+      })})
+      .then(function(){
         note.className='form-note ok';
         note.textContent='Thank you, '+first.value.trim()+'. Your message has been sent and we will be in touch soon.';
         form.reset();
       })
-      .catch(function(){
+      .catch(function(err){if(window.console)console.warn('Enquiry not sent:',err&&err.message);
         note.className='form-note error';
         note.textContent="Sorry, your message couldn't be sent. Please email Sophie@skynclinik.com or message us on WhatsApp on +971 50 120 3493.";
       })

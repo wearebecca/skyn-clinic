@@ -15,9 +15,8 @@ Pages are opened with `#` links: `#dermatology`, `#laser-treatments`, `#aestheti
 
 ## Contact form
 
-Enquiries are sent to **Sophie@skynclinik.com** through [FormSubmit](https://formsubmit.co). There's no account to set up.
-The **first** enquiry sends Sophie an activation email from FormSubmit. Click the link in it, and every enquiry after that arrives as a normal email.
-To change the address, edit `FORM_TO` near the bottom of `index.html`.
+Enquiries are sent to **Sophie@skynclinik.com** through [Formspree](https://formspree.io).
+The form endpoint is `FORM_ENDPOINT` near the bottom of `index.html`. The receiving inbox is set in the Formspree dashboard.
 
 ## Editing
 
